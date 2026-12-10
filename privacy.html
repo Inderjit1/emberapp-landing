@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Ember</title>
+<style>
+:root {
+  --bg:        #FFF9F4;
+  --bg-alt:    #FBEDE3;
+  --bg-card:   #FFFFFF;
+  --text:      #2A1410;
+  --text-2:    #6E4A3E;
+  --accent:    #C2461F;
+  --accent-soft: #FBE3D6;
+  --border:    #F1D9CB;
+  --hero-bg:   #2A1410;
+  --hero-text: #FFF1E8;
+  --hero-text-2: #E2B9A4;
+  --hero-border: #4A2A20;
+  --radius:    8px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:        #1A0E0A;
+    --bg-alt:    #24140F;
+    --bg-card:   #2E1A13;
+    --text:      #FBEDE5;
+    --text-2:    #C9A291;
+    --accent:    #F07A4C;
+    --accent-soft: #3A2016;
+    --border:    #43261C;
+  }
+}
+:root[data-theme="dark"] {
+  --bg:        #1A0E0A;
+  --bg-alt:    #24140F;
+  --bg-card:   #2E1A13;
+  --text:      #FBEDE5;
+  --text-2:    #C9A291;
+  --accent:    #F07A4C;
+  --accent-soft: #3A2016;
+  --border:    #43261C;
+}
+:root[data-theme="light"] {
+  --bg:        #FFF9F4;
+  --bg-alt:    #FBEDE3;
+  --bg-card:   #FFFFFF;
+  --text:      #2A1410;
+  --text-2:    #6E4A3E;
+  --accent:    #C2461F;
+  --accent-soft: #FBE3D6;
+  --border:    #F1D9CB;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  font-size: 16px;
+}
+a { color: var(--accent); }
+.nav {
+  background: var(--hero-bg);
+  border-bottom: 1px solid var(--hero-border);
+}
+.nav-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  max-width: 760px; margin: 0 auto; padding: 0 24px;
+  height: 60px;
+}
+.nav-logo {
+  font-family: 'Palatino Linotype', Palatino, Georgia, serif;
+  font-size: 1.35rem; font-weight: 700;
+  color: var(--hero-text); letter-spacing: -0.01em;
+}
+.nav-logo span { color: #C084F5; }
+.nav-back { font-size: 0.85rem; color: var(--hero-text-2); text-decoration: none; }
+.container { max-width: 760px; margin: 0 auto; padding: 64px 24px 96px; }
+h1 {
+  font-family: 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
+  font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 700; letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+.updated { font-size: 0.85rem; color: var(--text-2); margin-bottom: 40px; }
+h2 {
+  font-size: 1.2rem; font-weight: 600; margin: 36px 0 12px;
+}
+p, li { color: var(--text-2); font-size: 0.96rem; margin-bottom: 14px; }
+ul { padding-left: 22px; margin-bottom: 14px; }
+strong { color: var(--text); }
+.callout {
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 24px 0;
+}
+.callout p { color: var(--text); margin-bottom: 0; }
+footer {
+  border-top: 1px solid var(--border);
+  padding: 32px 24px;
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--text-2);
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="nav-logo">Ember<span>.</span></div>
+    <a class="nav-back" href="index.html">&larr; Back to Ember</a>
+  </div>
+</nav>
+
+<div class="container">
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: December 9, 2026</p>
+
+  <div class="callout">
+    <p><strong>The short version:</strong> Ember stores everything you enter locally on your iPhone using Apple's SwiftData framework. There is no account, no server, and no third-party data sharing. Ember does not collect or transmit your health data anywhere.</p>
+  </div>
+
+  <h2>1. Information We Collect</h2>
+  <p>Ember does not require you to create an account and does not collect your name, email address, or any other identifying information in order to use the app.</p>
+  <p>All data you enter into Ember — including pain ratings, flares, cycle dates, symptoms, lab values, medications, and notes — is stored exclusively on your device using Apple's on-device SwiftData storage framework. This data is never transmitted to Ember's developer or to any third party.</p>
+  <p>If you choose to email us, including through Send Feedback in the app, we receive your email address and whatever you write, and use them to read and reply to your message. Ember does not attach any of your health data.</p>
+
+  <h2>2. Apple Health (HealthKit)</h2>
+  <p>If you choose to connect Apple Health, Ember reads your menstrual flow and body weight through Apple's HealthKit framework, under permissions you explicitly grant. Ember does not write to Apple Health. This data exchange happens directly between Ember and the Health app on your device, governed by Apple's own HealthKit privacy protections — it does not pass through any server we operate.</p>
+
+  <h2>3. Subscriptions &amp; Payment</h2>
+  <p>Ember+ subscriptions and the lifetime purchase are processed entirely by Apple through StoreKit. Ember's developer never receives your payment information. The only network communication Ember performs related to subscriptions is the standard App Store receipt validation, handled directly between your device and Apple's servers.</p>
+
+  <h2>4. Data Deletion</h2>
+  <p>Because all data lives only on your device, deleting the Ember app deletes all associated data immediately and permanently. There is no copy retained anywhere else.</p>
+
+  <h2>5. Analytics &amp; Tracking</h2>
+  <p>Ember does not use analytics, advertising, or third-party tracking, and contains no analytics library. No usage data, device identifiers, or health information is collected or transmitted for analytics purposes.</p>
+
+  <h2>6. Children's Privacy</h2>
+  <p>Ember is not directed at children under 13, and we do not knowingly collect any information from children, consistent with the fact that the app itself collects no information from anyone.</p>
+
+  <h2>7. Changes to This Policy</h2>
+  <p>If this policy changes, the updated version will be posted at this URL with a revised "Last updated" date.</p>
+
+  <h2>8. Contact</h2>
+  <p>Questions about this policy can be sent to <a href="mailto:michaelsingh790@gmail.com">michaelsingh790@gmail.com</a>.</p>
+</div>
+
+<footer>
+  &copy; 2026 Ember Health. Not medical advice.
+</footer>
+
+</body>
+</html>

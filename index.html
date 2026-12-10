@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ember: Endometriosis Tracker</title>
+<style>
+:root {
+  --bg:        #FFF9F4;
+  --bg-alt:    #FBEDE3;
+  --bg-card:   #FFFFFF;
+  --text:      #2A1410;
+  --text-2:    #6E4A3E;
+  --accent:    #C2461F;
+  --accent-soft: #FBE3D6;
+  --border:    #F1D9CB;
+  --hero-bg:   #2A1410;
+  --hero-text: #FFF1E8;
+  --hero-text-2: #E2B9A4;
+  --hero-border: #4A2A20;
+  --radius:    8px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:        #1A0E0A;
+    --bg-alt:    #24140F;
+    --bg-card:   #2E1A13;
+    --text:      #FBEDE5;
+    --text-2:    #C9A291;
+    --accent:    #F07A4C;
+    --accent-soft: #3A2016;
+    --border:    #43261C;
+  }
+}
+:root[data-theme="dark"] {
+  --bg:        #1A0E0A;
+  --bg-alt:    #24140F;
+  --bg-card:   #2E1A13;
+  --text:      #FBEDE5;
+  --text-2:    #C9A291;
+  --accent:    #F07A4C;
+  --accent-soft: #3A2016;
+  --border:    #43261C;
+}
+:root[data-theme="light"] {
+  --bg:        #FFF9F4;
+  --bg-alt:    #FBEDE3;
+  --bg-card:   #FFFFFF;
+  --text:      #2A1410;
+  --text-2:    #6E4A3E;
+  --accent:    #C2461F;
+  --accent-soft: #FBE3D6;
+  --border:    #F1D9CB;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  font-size: 16px;
+}
+a { color: var(--accent); }
+.nav {
+  background: var(--hero-bg);
+  border-bottom: 1px solid var(--hero-border);
+}
+.nav-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  max-width: 760px; margin: 0 auto; padding: 0 24px;
+  height: 60px;
+}
+.nav-logo {
+  font-family: 'Palatino Linotype', Palatino, Georgia, serif;
+  font-size: 1.35rem; font-weight: 700;
+  color: var(--hero-text); letter-spacing: -0.01em;
+}
+.nav-logo span { color: #C084F5; }
+.nav-back { font-size: 0.85rem; color: var(--hero-text-2); text-decoration: none; }
+.container { max-width: 760px; margin: 0 auto; padding: 64px 24px 96px; }
+h1 {
+  font-family: 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
+  font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 700; letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+.updated { font-size: 0.85rem; color: var(--text-2); margin-bottom: 40px; }
+h2 {
+  font-size: 1.2rem; font-weight: 600; margin: 36px 0 12px;
+}
+p, li { color: var(--text-2); font-size: 0.96rem; margin-bottom: 14px; }
+ul { padding-left: 22px; margin-bottom: 14px; }
+strong { color: var(--text); }
+.callout {
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 24px 0;
+}
+.callout p { color: var(--text); margin-bottom: 0; }
+footer {
+  border-top: 1px solid var(--border);
+  padding: 32px 24px;
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--text-2);
+}
+</style>
+<style>
+.hero{max-width:720px;margin:0 auto;padding:64px 24px 24px;text-align:center}
+.hero h1{font-size:40px;line-height:1.15;margin-bottom:16px}
+.hero p{color:var(--text-2);font-size:18px}
+.grid{max-width:720px;margin:24px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.card{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:20px}
+.card h3{font-size:16px;margin-bottom:6px}.card p{color:var(--text-2);font-size:15px}
+.foot{max-width:720px;margin:40px auto;padding:0 24px 40px;color:var(--text-2);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<section class="hero">
+<h1>Ember</h1>
+<p>A private endometriosis diary. Rate your pain each day, time your flares, see pain alongside your cycle, and bring a clear record to your doctor.</p>
+</section>
+<section class="grid">
+<div class="card"><h3>Pain, every day</h3><p>Rate pelvic pain from 0 to 10, note where it hurts and whether it came with your period, sex, bowel movements or peeing.</p></div>
+<div class="card"><h3>Flare timer</h3><p>Start a timer when a flare hits. When it eases, note how bad it got and what helped.</p></div>
+<div class="card"><h3>Doctor report</h3><p>A PDF of your pain, flares, cycles, symptoms, labs and medications, with your questions at the top (Ember+).</p></div>
+<div class="card"><h3>Private by design</h3><p>No account, no server, no analytics. Everything stays on your iPhone.</p></div>
+</section>
+<p class="foot"><a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a><br>© 2026 Ember Health. Ember is a tracking tool, not medical advice.</p>
+</body>
+</html>
